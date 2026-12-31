@@ -1,0 +1,19 @@
+{
+  "name": "PRF 2027 — Central de Estudos",
+  "short_name": "PRF 2027",
+  "description": "Acompanhe cronograma, questões, revisões, simulados, redações e TAF.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f6fa",
+  "theme_color": "#6027be",
+  "icons": [
+    {
+      "src": "mascote-prf.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
